@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Treino da Mirrela 💗</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="hero">
+  <div class="foto-wrapper">
+    <img src="mirrela.png" alt="Mirrela" class="foto-perfil">
+  </div>
+
+  <h1>Mirrela</h1>
+  <p>Hipertrofia • Foco em Quadríceps</p>
+
+  <div class="contador">
+    🔥 Treinos concluídos: <strong id="contadorTreinos">0</strong>
+  </div>
+
+  <div class="contador">
+    💀 Sofrimentos no Búlgaro: <strong id="contadorBulgaro">0</strong>
+  </div>
+
+  <button class="princesa-btn" onclick="togglePrincesa()">
+    👑 Modo Princesa do Búlgaro
+  </button>
+</header>
+
+<nav class="dias">
+  <button onclick="mostrarTreino('seg')">SEG</button>
+  <button onclick="mostrarTreino('ter')">TER</button>
+  <button onclick="mostrarTreino('qua')">QUA</button>
+  <button onclick="mostrarTreino('qui')">QUI</button>
+  <button onclick="mostrarTreino('sex')">SEX</button>
+</nav>
+
+<div class="pesquisa">
+  <input type="text" id="filtro" placeholder="🔍 Buscar exercício..." onkeyup="filtrarExercicios()">
+</div>
+
+<main class="conteudo">
+
+  <!-- TREINOS (INALTERADOS) -->
+  <!-- SEG -->
+  <section class="treino" id="seg">
+    <h2>💗 Quadríceps + Panturrilha</h2>
+    <ul>
+      <li onclick="toggleCheck(this)">Agachamento Livre <span>3x 8–12</span></li>
+      <li onclick="toggleCheck(this)">Leg Press <span>3x 8–12</span></li>
+      <li class="destaque bulgaro" onclick="toggleCheck(this)">🔥 Agachamento Búlgaro <span>3x 8–12</span></li>
+      <li onclick="toggleCheck(this)">Cadeira Extensora <span>3x 8–12</span></li>
+      <li onclick="toggleCheck(this)">Panturrilha <span>4x 8–12</span></li>
+    </ul>
+  </section>
+
+  <!-- TER -->
+  <section class="treino" id="ter">
+    <h2>💪 Costas + Bíceps</h2>
+    <ul>
+      <li onclick="toggleCheck(this)">Puxada na Frente <span>3x 8–12</span></li>
+      <li onclick="toggleCheck(this)">Remada Baixa <span>3x 8–12</span></li>
+      <li onclick="toggleCheck(this)">Remada Halteres <span>3x 8–12</span></li>
+      <li onclick="toggleCheck(this)">Rosca Direta <span>3x 8–12</span></li>
+      <li onclick="toggleCheck(this)">Rosca Martelo <span>3x 8–12</span></li>
+    </ul>
+  </section>
+
+  <!-- QUA -->
+  <section class="treino" id="qua">
+    <h2>🍑 Posterior + Glúteo</h2>
+    <ul>
+      <li onclick="toggleCheck(this)">Mesa Flexora <span>3x 8–12</span></li>
+      <li onclick="toggleCheck(this)">Stiff <span>3x 8–12</span></li>
+      <li onclick="toggleCheck(this)">Afundo <span>3x 8–12</span></li>
+      <li onclick="toggleCheck(this)">Abdutora <span>3x 8–12</span></li>
+      <li onclick="toggleCheck(this)">Coice no Cabo <span>3x 8–12</span></li>
+    </ul>
+  </section>
+
+  <!-- QUI -->
+  <section class="treino" id="qui">
+    <h2>✨ Ombros + Tríceps</h2>
+    <ul>
+      <li onclick="toggleCheck(this)">Desenvolvimento <span>3x 8–12</span></li>
+      <li onclick="toggleCheck(this)">Elevação Lateral <span>3x 8–12</span></li>
+      <li onclick="toggleCheck(this)">Elevação Frontal <span>3x 8–12</span></li>
+      <li onclick="toggleCheck(this)">Tríceps Corda <span>3x 8–12</span></li>
+      <li onclick="toggleCheck(this)">Tríceps Testa <span>3x 8–12</span></li>
+    </ul>
+  </section>
+
+  <!-- SEX -->
+  <section class="treino" id="sex">
+    <h2>🔥 Leg Day</h2>
+    <ul>
+      <li onclick="toggleCheck(this)">Hack / Smith <span>3x 8–12</span></li>
+      <li class="destaque bulgaro" onclick="toggleCheck(this)">🔥 Agachamento Búlgaro <span>3x 8–12</span></li>
+      <li onclick="toggleCheck(this)">Leg Press <span>3x 8–12</span></li>
+      <li onclick="toggleCheck(this)">Mesa Flexora <span>3x 8–12</span></li>
+      <li onclick="toggleCheck(this)">Passada Caminhando <span>3x 8–12</span></li>
+    </ul>
+  </section>
+
+  <!-- ZOEIRA -->
+  <section class="zoeira">
+    <img src="bruno.png" alt="Bruno" class="foto-bruno">
+    <p>
+      ⚠️ <strong>Aviso importante:</strong><br>
+      Caso a Mirrela se perca no treino, fique confusa ou pense em ir embora,
+      lembre-se: <br><br>
+      <strong>FOI VOCÊ QUE PEDIU O BÚLGARO.</strong> 💀🔥  
+      <br><br>
+      Esse app funciona até <strong>sem internet</strong>, então não tem desculpa 😈
+    </p>
+  </section>
+
+</main>
+
+<div id="confete"></div>
+
+<footer class="rodape">
+  💗 Projeto treino + zoeira • Offline friendly
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
